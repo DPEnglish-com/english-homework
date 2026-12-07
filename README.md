@@ -35,7 +35,7 @@ iOS 微信不能把聊天里的 HTML 附件交给浏览器打开，也没有“�
 ## 发音与制作
 
 - 单词、字母、人名：有道 `dictvoice` 美音。
-- 整句：有道能整句则用；`Do you have a balloon?`、`He is Danny.` 等读不了的句子用分段拼接；DeepSeek TTS 余额恢复后可一键重生成。
+- 整句：有道能整句则用；`Do you have a balloon?`、`He is Danny.` 等读不了的 8 条整句已用 DeepSeek TTS 重生成。
 - 全部音频内嵌 base64，页面不请求外部音频；页面不写 API key。
 - 生成与校验脚本在 `2026-12-07_课后作业/制作素材/`（`build_audio.py`、`build.py`、`verify.py`）。
 
